@@ -1,0 +1,19 @@
+{
+    "name": "studysphere-ai",
+    "version": "1.0.0",
+    "description": "AI-powered flashcard learning platform",
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "tsc",
+        "dev": "tsc --watch",
+        "start": "node dist/index.js"
+    },
+    "dependencies": {
+        "@supabase/supabase-js": "^2.38.0",
+        "axios": "^1.11.0"
+    },
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "typescript": "^5.0.0"
+    }
+}
